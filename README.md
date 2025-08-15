@@ -38,7 +38,7 @@ The dataset consists of multiple financial indicators that influence gold prices
 ## 🚀 How to Use
 1. Clone the repository:
    ```sh
-   git clone https://github.com/Devashish10112003/gold-price-prediction.git
+   git clone https://github.com/Vatsal-patel7/Gold-Price-Prediction.git
    ```
 2. Install dependencies:
    ```sh
